@@ -1,0 +1,9 @@
+io\github\lukakurkhuli\aqa\pages\BasePage.class
+io\github\lukakurkhuli\aqa\core\DriverFactory.class
+io\github\lukakurkhuli\aqa\pages\LoginPage.class
+io\github\lukakurkhuli\aqa\tests\CartTest.class
+io\github\lukakurkhuli\aqa\core\Config.class
+io\github\lukakurkhuli\aqa\pages\CartPage.class
+io\github\lukakurkhuli\aqa\core\BaseUiTest.class
+io\github\lukakurkhuli\aqa\pages\InventoryPage.class
+io\github\lukakurkhuli\aqa\tests\LoginTest.class
